@@ -1,0 +1,52 @@
+.video-banner {
+  padding: 5px 2rem;
+  background-color: #faf7f2;
+}
+
+.video-grid {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  height: 240px; 
+}
+
+.video-slot {
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.4), 0 4px 12px rgba(0, 0, 0, 0.04);
+  background: #1a1a1a; 
+}
+
+.video-element {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+@media (max-width: 768px) {
+  .video-banner {
+    padding: 1.5rem 1rem;
+  }
+  .video-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    height: auto;
+    max-height: 600px;
+  }
+  .video-slot {
+    aspect-ratio: 16 / 9;
+    height: auto;
+  }
+}
+
+@media (max-width: 480px) {
+  .video-banner {
+    padding: 1rem 0.5rem;
+  }
+  .video-grid {
+    gap: 8px;
+  }
+}

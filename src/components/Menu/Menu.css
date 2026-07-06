@@ -1,0 +1,273 @@
+.menu-section {
+  padding: 8rem 2rem;
+  background-color: #faf7f2;
+}
+
+.menu-container {
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.menu-title {
+  text-align: center;
+  font-family: 'Fraunces', serif;
+  font-weight: 900; 
+  font-size: 3.5rem;
+  color: #271b0f;   
+  letter-spacing: -0.02em;
+}
+
+.slider-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.menu-slider {
+  display: flex;
+  gap: 2rem;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  padding: 5rem 0.5rem;
+  flex: 1;
+  -ms-overflow-style: none;
+  scrollbar-width: none;  
+}
+
+.menu-slider::-webkit-scrollbar {
+  display: none;          
+}
+
+.arrow {
+  position: absolute;
+  top: 50%;
+  right: 30%;
+  transform: translateY(-50%);
+  z-index: 10;
+  width: 48px;
+  height: 48px;
+  border: none;
+  border-radius: 50%;
+  background: #ffffff;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.10);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.6rem;
+  color: #1A1A1A;
+  cursor: pointer;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.arrow:hover {
+  transform: translateY(-50%) scale(1.08);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+.arrow-left {
+  left: -60px;
+}
+
+.arrow-right {
+  right: -60px;
+}
+
+.menu-card {
+  flex: 0 0 280px;
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.06);
+  padding: 2.5rem 1.2rem 1.2rem;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  transition: transform 0.2s;
+}
+
+.menu-card:hover {
+  transform: translateY(-5px);
+}
+
+.card-image-wrapper {
+  position: absolute;
+  top: -50px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 120px;
+  height: 120px;
+  z-index: 2;
+}
+
+.card-image {
+  width: 90%;
+  height: 90%;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.heart-btn {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  background: none;
+  border: none;
+  font-size: 1.3rem;
+  color: #ccc;
+  cursor: pointer;
+  transition: color 0.2s, transform 0.2s;
+  z-index: 5;
+}
+
+.heart-btn:hover {
+  color: #C62828;
+  transform: scale(1.1);
+}
+
+.card-content {
+  margin-top: 60px;
+  text-align: left;
+}
+
+.card-title {
+  font-family: 'Fraunces', serif;
+  font-weight: 700;
+  font-size: 1.5rem;
+  color: #1A1A1A;
+  margin: 0 0 0.4rem 0;
+  
+}
+
+.card-description {
+  font-family: 'Inter', sans-serif;
+  font-weight: 400;
+  font-size: 0.9rem;
+  color: #888;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: auto;
+  padding-top: 1.2rem;
+  border-top: 1px solid #f0ebe6;
+}
+
+.card-price {
+  font-family: 'Inter', sans-serif;
+  font-weight: 700;
+  font-size: 1.2rem;
+  color: #C62828;
+}
+
+.card-add-btn {
+  background: #C62828;
+  color: #fff;
+  border: none;
+  border-radius: 30px;
+  padding: 0.5rem 1.2rem;
+  font-family: 'Inter', sans-serif;
+  font-weight: 600;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+  cursor: pointer;
+  transition: background 0.25s, transform 0.15s;
+}
+
+.card-add-btn:hover {
+  background: #b71c1c;
+  transform: scale(1.04);
+}
+
+@media (max-width: 992px) {
+  .arrow-left {
+    left: -10px;
+  }
+  .arrow-right {
+    right: -10px;
+  }
+  .arrow {
+    width: 40px;
+    height: 40px;
+    font-size: 1.2rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .menu-section {
+    padding: 3rem 1rem;
+  }
+
+  .menu-title {
+    font-size: 2.2rem;
+  }
+
+  .menu-card {
+    flex: 0 0 240px;
+    padding: 1.8rem 1rem 1rem;
+  }
+
+  .card-image-wrapper {
+    width: 80px;
+    height: 80px;
+    top: -35px;
+  }
+
+  .card-content {
+    margin-top: 50px;
+  }
+
+  .card-title {
+    font-size: 1.2rem;
+  }
+
+  .arrow {
+    width: 36px;
+    height: 36px;
+    font-size: 1rem;
+  }
+
+  .arrow-left {
+    left: -6px;
+  }
+  .arrow-right {
+    right: -6px;
+  }
+}
+
+@media (max-width: 480px) {
+  .menu-card {
+    flex: 0 0 200px;
+  }
+
+  .card-image-wrapper {
+    width: 70px;
+    height: 70px;
+    top: -30px;
+  }
+
+  .card-content {
+    margin-top: 40px;
+  }
+
+  .card-title {
+    font-size: 1rem;
+  }
+
+  .card-description {
+    font-size: 0.8rem;
+  }
+
+  .card-add-btn {
+    font-size: 0.7rem;
+    padding: 0.4rem 1rem;
+  }
+
+  .arrow {
+    display: none;
+  }
+}
